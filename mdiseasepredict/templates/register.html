@@ -1,0 +1,58 @@
+{%load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    {% include "designs/head.html" %}
+
+</head>
+
+<body>
+    {% include "designs/mid.html" %}
+        <center><h2> {{msg}} </h2> </center>
+    <!-- Registration Form Start -->
+    <div class="container bg-light p-4 rounded mt-4" style="max-width: 500px;">
+        <h2 class="text-center">Register</h2>
+        <form autocomplete="off"  method="post" name="register" class="mt-4">
+            <div class="mb-3">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" autofocus="on" class="form-control" id="name" name="name" required>
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+            <div class="mb-3">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="number" class="form-control" id="phone" name="phone" required>
+            </div>
+            <div class="mb-3">
+                <label for="gender" class="form-label">Gender</label>
+                <select id="gender" name="gender" class="form-select">
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" class="form-control" id="password" name="password" required>
+            </div>
+            <div class="mb-3">
+                <label for="confirm_password" class="form-label">Confirm Password</label>
+                <input type="password" class="form-control" id="confirm_password" name="confirm_password" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Register</button>
+        {% csrf_token %}
+        </form>
+        <div class="mt-3 text-center">
+            <p>Already have an account? <a href="index">Login here</a></p>
+        </div>
+    </div>
+    <!-- Registration Form End -->
+    {% include "designs/last.html" %}
+
+</body>
+
+</html>

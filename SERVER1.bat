@@ -1,0 +1,2 @@
+cd MULTIDISEASE
+streamlit run multiplediseaseprediction.py

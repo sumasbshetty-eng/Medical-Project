@@ -1,0 +1,81 @@
+{%load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    {% include "designs/head.html" %}
+</head>
+
+<body>
+    {% include "designs/mid.html" %}
+
+    <!-- About Start -->
+<div class="container-fluid py-5 wow fadeInUp" data-wow-delay="0.1s">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-7">
+                <div class="section-title mb-4">
+                    <h5 class="position-relative d-inline-block text-primary text-uppercase">About Us</h5>
+                    <h1 class="display-5 mb-0">Empowering you with cutting-edge technology to detect diseases early and ensure a healthier future.</h1>
+                </div>
+                <h4 class="text-body fst-italic mb-4">Leveraging SVM, Logistic Regression, Streamlit, and TensorFlow to provide precise and early disease detection for a healthier tomorrow.</h4>
+                <div class="row g-3">
+                    <div class="col-sm-6 wow zoomIn" data-wow-delay="0.3s">
+                        <h5 class="mb-3"><i class="fa fa-check-circle text-primary me-3"></i>Heart Disease</h5>
+                        <h5 class="mb-3"><i class="fa fa-check-circle text-primary me-3"></i>Diabetes</h5>
+                        <h5 class="mb-3"><i class="fa fa-check-circle text-primary me-3"></i>Parkinson's Disease</h5>
+                    </div>
+                </div>
+                <a href="Login.html" class="btn btn-primary py-3 px-5 mt-4 wow zoomIn" data-wow-delay="0.6s">Get Started</a>
+            </div>
+            <div class="col-lg-5" style="min-height: 500px;">
+                <div class="position-relative h-100">
+                    <img class="position-absolute w-100 h-100 rounded wow zoomIn" data-wow-delay="0.9s" src="{% static 'img/carousel-1.jpg' %}" style="object-fit: cover;">
+                </div>
+            </div>
+        </div>
+        <!-- New Grid Layout -->
+        <div class="row mt-5">
+            <div class="col-md-4 mb-4">
+                <div class="card hover-effect">
+                    
+                    <div class="card-body">
+                        <h5 class="card-title">Diabetes</h5>
+                        <p class="card-text">Diabetes is a metabolic disorder that affects the body's ability to use glucose, a sugar found in foods. It is the leading cause of death worldwide.</p>
+                        <a href="https://www.who.int/news-room/fact-sheets/detail/diabetes#:~:text=Diabetes%20is%20a%20chronic%20disease,hormone%20that%20regulates%20blood%20glucose." class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card hover-effect">
+                    
+                    <div class="card-body">
+                        <h5 class="card-title">Heart Disease</h5>
+                        <p class="card-text">Heart disease is a group of disorders that affect the heart and blood vessels. It is the leading cause of death worldwide.</p>
+                        <a href="https://www.mayoclinic.org/diseases-conditions/heart-disease/symptoms-causes/syc-20353118" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-5">
+                <div class="card hover-effect">
+                    
+                    <div class="card-body">
+                        <h5 class="card-title">Parkinson's Disease</h5>
+                        <p class="card-text">Parkinson's disease is a neurodegenerative disorder that affects movement. It is the most common cause of dementia in the elderly.</p>
+                        <a href="https://www.mayoclinic.org/diseases-conditions/parkinsons-disease/symptoms-causes/syc-20376055" class="btn btn-primary">Learn More</a>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- About End -->
+
+    
+    {% include "designs/last.html" %}
+
+</body>
+
+</html>
